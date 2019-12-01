@@ -12,5 +12,7 @@ Report it! You can contact the developer at hipycas@gmail.com, report it in the 
 You can send an email to the owner and main developer hipycas@gmail.com. This is also an open repository and project, so you can contact any other person that aported to the project.
 # Help!
 Try to look in the wiki pages for what you need or use the `help()` command in the code. You can send me an email at hipycas@gmail.com for whatever you need and don't forget to take a look at our #help channel in our official Discord server.
+# I saw something that could be better
+Perfect! Send a message to the #feedback channel in our official Discord service, an email to hipycas@gmail.com or write it in the issues tab with the tag _improvement_.
 
 ***
