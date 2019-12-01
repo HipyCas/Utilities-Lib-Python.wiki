@@ -1,0 +1,16 @@
+### __Welcome to the Utilities-Lib-Python wiki!__
+***
+# What is it?
+The Utilities library for Python is a set of different functions and classes in the fields of maths, statistics, banking, physics, geometry, and a lot more!
+# Where can I use it?
+You can use it in any Python code or project. You can use it for personal or commercial projects, and modify it as you need; it is completely free.
+# Is there any way to install it?
+It appears in PyPi, system that lots of python IDEs and environments use for libraries, or if you prefer you can download the files from this repository and include them in your project. Face to the _Getting Started_ page for more information.
+# Something isn't working
+Report it! You can contact the developer at hipycas@gmail.com, report it in the issues tab on GitHub or send it trought the #report channel in our official Discord server.
+# I need to contact somebody
+You can send an email to the owner and main developer hipycas@gmail.com. This is also an open repository and project, so you can contact any other person that aported to the project.
+# Help!
+Try to look in the wiki pages for what you need or use the `help()` command in the code. You can send me an email at hipycas@gmail.com for whatever you need and don't forget to take a look at our #help channel in our official Discord server.
+
+***
