@@ -1,3 +1,3 @@
 ###### **CONTACT**
-hipycas@gmail.com
-[Official Discor server](https://discord.gg/uuWBe2v)
+hipycas@gmail.com <br>
+[Official Discord server](https://discord.gg/uuWBe2v)
